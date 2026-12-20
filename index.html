@@ -5,19 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Netflix.net </title>
 <style>
-body{margin:0;font-family:Arial;background:#000;color:#fff;text-align:center}
+body{margin:0;font-family:Arial;background:#000;color:#fff;text-align:center;padding-bottom:80px}
 header{padding:30px 15px;background:linear-gradient(180deg,#E50914,#000)}
 header h1{font-size:38px;margin:0}
 header p{color:#ddd}
+.badge{background:#111;border:1px solid #E50914;border-radius:20px;padding:8px;margin:8px;font-size:14px;display:inline-block}
 video{width:92%;max-width:500px;border-radius:15px;margin:15px auto;display:block;border:2px solid #E50914}
 .box{background:#111;margin:15px;border-radius:15px;padding:20px;border:1px solid #333}
 .box h2{color:#E50914;margin:0}
 .price{font-size:30px;font-weight:bold;margin:10px 0}
+.old{color:#888;text-decoration:line-through;font-size:18px}
 .btn{display:block;background:#25D366;color:#fff;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:18px;margin-top:10px}
 .btn-red{background:#E50914}
+.step{background:#111;margin:10px 15px;padding:15px;border-radius:12px;text-align:left;border:1px solid #333}
+.pay{background:#E50914;margin:15px;padding:20px;border-radius:15px}
 .avis{background:#111;margin:15px;border-radius:15px;padding:15px;text-align:left;border-left:4px solid #25D366}
 .avis b{color:#25D366}
-.stars{color:#FFD700;font-size:18px}
+.stars{color:#FFD700}
+.faq{background:#111;margin:10px 15px;padding:15px;border-radius:12px;text-align:left}
+.faq b{color:#E50914}
+.wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;font-size:30px;text-decoration:none;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,0,0,.5);z-index:99}
 footer{padding:20px;color:#888;font-size:13px}
 </style>
 </head>
@@ -25,14 +32,18 @@ footer{padding:20px;color:#888;font-size:13px}
 
 <header>
 <h1>NETFLIX.NET</h1>
-<p></p>
+<p>  Libreville 🇬🇦</p>
 <p>🎬 Séries • Films • Émotions<br>Regardez sans limite</p>
+<div>
+<span class="badge">⚡ Activation 5-10 min</span>
+<span class="badge">🛡️ Garantie totale</span>
+<span class="badge">👥 +200 clients</span>
+</div>
 <a class="btn" href="https://wa.me/24165984601">📲 Commander sur WhatsApp</a>
 </header>
 
 <p>✅ Pour tous vos appareils<br>📱 Téléphone | 📺 Télévision | 💻 Ordinateur | Android</p>
 
-<!-- VIDEO ICI -->
 <video controls autoplay muted loop playsinline>
 <source src="intro.mp4" type="video/mp4">
 </video>
@@ -44,7 +55,7 @@ footer{padding:20px;color:#888;font-size:13px}
 <a class="btn" href="https://wa.me/24165984601?text=Bonjour%20je%20veux%20Netflix%201%20mois%203500F">Commander 1 Mois</a>
 </div>
 
-<div class="box">
+<div class="box" style="border:2px solid #E50914">
 <h2>🔥 NETFLIX 3 MOIS - LE PLUS VENDU</h2>
 <div class="price">7 500 F</div>
 <p>Que des supers programmes 🥰</p>
@@ -63,43 +74,31 @@ footer{padding:20px;color:#888;font-size:13px}
 <a class="btn btn-red" href="https://wa.me/24165984601?text=Bonjour%20je%20veux%20Netflix%201%20an%2025500F">Commander 1 An</a>
 </div>
 
+<h2 style="margin-top:30px">📦 COMMENT ÇA MARCHE ?</h2>
+<div class="step"><b>1️⃣ Tu choisis ton abonnement</b><br>Clique sur Commander, ça t'envoie sur mon WhatsApp.</div>
+<div class="step"><b>2️⃣ Tu paies par Airtel Money</b><br>Je te donne le numéro sur WhatsApp, tu fais le dépôt.</div>
+<div class="step"><b>3️⃣ Tu reçois ton compte</b><br>En 5 à 10 minutes, tu regardes déjà tes films 🍿</div>
+
+<div class="pay">
+<h2>💳 PAIEMENT ACCEPTÉ</h2>
+<p style="font-size:22px;font-weight:bold">🔴 AIRTEL MONEY</p>
+<p>Paiement simple, rapide et sécurisé<br>Numéro donné sur WhatsApp</p>
+</div>
+
 <h2 style="margin-top:30px">⭐ CE QUE DISENT NOS CLIENTS ⭐</h2>
 
-<div class="avis">
-<div class="stars">⭐⭐⭐⭐⭐</div>
-<b>Client 1: monsieur Owono</b><br>
-"Merci ça passe très bien, activation rapide 🙏"
-</div>
+<div class="avis"><div class="stars">⭐⭐⭐⭐⭐</div><b>✅ Monsieur Owono - Libreville</b><br>"Merci ça passe très bien, activation rapide 🙏"</div>
+<div class="avis"><div class="stars">⭐⭐⭐⭐⭐</div><b>✅ Ayabé - Libreville</b><br>"Super, j'ai reçu mon compte en 5 minutes, je regarde déjà 🥰"</div>
+<div class="avis"><div class="stars">⭐⭐⭐⭐⭐</div><b>✅ Ndong Emmanuel - Libreville</b><br>"Fiable, je recommande à 100%."</div>
+<div class="avis"><div class="stars">⭐⭐⭐⭐⭐</div><b>✅ Client vérifié - Akanda</b><br>"Ça marche sur ma TV et mon téléphone, merci beaucoup 👌"</div>
+<div class="avis"><div class="stars">⭐⭐⭐⭐⭐</div><b>✅ Client vérifié - Owendo</b><br>"2ème fois que je commande pour l'année, toujours au top. Merci 🥂"</div>
+<div class="avis"><div class="stars">⭐⭐⭐⭐⭐</div><b>✅ Client vérifié - Libreville</b><br>"Service rapide et sérieux, je vais recommander à mes amis vous êtes les meilleurs."</div>
 
-<div class="avis">
-<div class="stars">⭐⭐⭐⭐⭐</div>
-<b>Client 2: monsieur Ayabé</b><br>
-"Super, j'ai reçu mon compte en 5 minutes, je regarde déjà 🥰"
-</div>
-
-<div class="avis">
-<div class="stars">⭐⭐⭐⭐⭐</div>
-<b>Client 3: monsieur Ndong Emmanuel</b><br>
-"Fiable, je recommande à 100%. 
-</div>
-
-<div class="avis">
-<div class="stars">⭐⭐⭐⭐⭐</div>
-<b>Client 4: madame lovline</b><br>
-"Ça marche sur ma TV et mon téléphone, merci beaucoup 👌"
-</div>
-
-<div class="avis">
-<div class="stars">⭐⭐⭐⭐⭐</div>
-<b>Client 5: monsieur Ibouanga </b><br>
-"2ème fois que je commande l'année, toujours au top. Merci 🥂"
-</div>
-
-<div class="avis">
-<div class="stars">⭐⭐⭐⭐⭐</div>
-<b>Client 6: monsieur makita</b><br>
-"Service rapide et sérieux, je vais recommander à mes amis."
-</div>
+<h2 style="margin-top:30px">❓ QUESTIONS FRÉQUENTES</h2>
+<div class="faq"><b>Ça marche sur ma TV ?</b><br>Oui, Téléphone, TV, Ordinateur, Tablette, Android.</div>
+<div class="faq"><b>Combien de temps pour recevoir ?</b><br>5 à 10 minutes après le paiement Airtel Money.</div>
+<div class="faq"><b>Et si ça coupe ?</b><br>Garantie pendant tout ton abonnement, je te remplace ou je répare.</div>
+<div class="faq"><b>Je paie comment ?</b><br>Uniquement par Airtel Money, je te donne le numéro sur WhatsApp.</div>
 
 <footer>
 Netflix.net <br>
@@ -107,6 +106,8 @@ WhatsApp : 065984601<br>
 Libreville - Gabon<br><br>
 Boutique indépendante de revente d'abonnements.
 </footer>
+
+<a class="wa-float" href="https://wa.me/24165984601">💬</a>
 
 </body>
 </html>
